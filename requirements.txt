@@ -1,0 +1,12 @@
+runpod==1.7.12
+
+# fast-detect-gpt
+torch
+numpy
+transformers==4.28.1
+datasets==2.14.6
+matplotlib
+tqdm
+openai
+nltk
+scikit-learn
